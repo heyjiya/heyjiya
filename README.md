@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm a Cybersecurity Enthusiast 👋
 
-<!--
-**heyjiya/heyjiya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student | Aspiring Cybersecurity Professional
 
-Here are some ideas to get you started:
+I'm a beginner in cybersecurity, passionate about understanding digital security, identifying vulnerabilities, and learning how to protect systems and networks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔐 About Me
+- Currently learning Cybersecurity and Networking.
+- Building hands-on projects using Python.
+- Exploring Linux and security tools.
+- Interested in SOC Analysis and Network Security.
+- Continuously improving my technical and problem-solving skills.
+
+### 🛠️ Technical Skills
+- **Programming:** Python
+- **Operating Systems:** Windows, Linux (Learning)
+- **Networking:** Networking Fundamentals
+- **Tools:** Git, GitHub, VS Code
+
+### 💻 Cybersecurity Projects
+### 💻 Cybersecurity Projects
+- Password Strength Checker & Generator
+- Brute Force Login Detection
+- Network Port Scanner
+- SIEM Project (Currently Working On)
+
+### 📜 Certifications
+- Cisco Networking Academy – Introduction to Cybersecurity
+
+### 🎯 Current Goal
+To gain practical cybersecurity experience through projects, continuous learning, and internship opportunities.
+
+---
+*Learning every day. Building skills. Growing in Cybersecurity.* 🚀
