@@ -16,8 +16,7 @@ I'm a beginner in cybersecurity, passionate about understanding digital security
 - **Operating Systems:** Windows, Linux (Learning)
 - **Networking:** Networking Fundamentals
 - **Tools:** Git, GitHub, VS Code
-
-### 💻 Cybersecurity Projects
+- 
 ### 💻 Cybersecurity Projects
 - Password Strength Checker & Generator
 - Brute Force Login Detection
